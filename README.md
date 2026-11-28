@@ -111,9 +111,6 @@ Banking-Transaction-Fraud-Analytics/
 ├── Python/
 │   └── Banking_Fraud_Data_Cleaning.ipynb
 │
-├── Cleaned_Data/
-│   └── cleaned_transactions.csv
-│
 ├── PowerBI/
 │   ├── Banking_Transaction_Dashboard.pbix
 │   ├── Fraud_Detection_Dashboard.pbix
